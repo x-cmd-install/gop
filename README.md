@@ -14,11 +14,11 @@ x install gop
 
 ## Code insight
 
-Total: **57,292** lines of code across **388** files in the top 5 languages.
+Total: **57,747** lines of code across **391** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 57,211 | 11,424 | 8,241 | 383 |
+| Go | 57,666 | 11,474 | 8,267 | 386 |
 | Makefile | 44 | 0 | 17 | 1 |
 | Dockerfile | 27 | 0 | 7 | 1 |
 | Bash | 4 | 32 | 6 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-20)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-08
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 9,503 · **Forks**: 567 · **Open issues**: 646 · **Contributors**: 48
+- **Stars**: 9,503 · **Forks**: 567 · **Open issues**: 647 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 1975 · **Open PRs**: 20 · **Closed issues**: 616 · **Open issues**: 30 · **Commits**: 6329
+- **Releases**: 143 · **Merged PRs**: 1977 · **Open PRs**: 18 · **Closed issues**: 616 · **Open issues**: 31 · **Commits**: 6333
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 37 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-09 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 37 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for gop lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:55:28Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:54:26Z._
