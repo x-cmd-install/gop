@@ -33,7 +33,7 @@ Total: **57,747** lines of code across **391** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-20)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-27
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **57,747** lines of code across **391** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 1978 · **Open PRs**: 18 · **Closed issues**: 615 · **Open issues**: 31 · **Commits**: 6335
+- **Releases**: 143 · **Merged PRs**: 1979 · **Open PRs**: 18 · **Closed issues**: 615 · **Open issues**: 31 · **Commits**: 6337
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 37 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 37 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gop lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:34:13Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:55Z._
