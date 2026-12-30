@@ -24,6 +24,16 @@ x install gop
 | Bash | 4 | 32 | 6 | 2 |
 | JavaScript | 4 | 0 | 1 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.9 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/goplus/gop>
@@ -38,7 +48,7 @@ x install gop
 
 ## 流行度
 
-- **Star**: 9,505 · **Fork**: 568 · **开放 issue**: 646 · **贡献者**: 48
+- **Star**: 9,505 · **Fork**: 567 · **开放 issue**: 646 · **贡献者**: 48
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install gop
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 37 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 37 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -84,4 +94,4 @@ gop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:57:24Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:13:24Z._
